@@ -1,0 +1,16 @@
+{
+	"name": "lambadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "4ecb10f2-7ac0-44cd-ba47-4741fc9748f6",
+		"tenantId": "e0d039aa-3980-425d-ad1f-9af74090f29a"
+	}
+}
